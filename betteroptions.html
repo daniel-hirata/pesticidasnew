@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultive Vida, Não Veneno</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Karantina:wght@300;400;700&family=Keania+One&display=swap');
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html, body {
+            height: 100%;
+            background: #3B573E;
+            animation: fade-in 1.6s linear;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .title {
+            width: 90%;
+            max-width: 900px;
+            color: white;
+            font-size: clamp(1.8rem, 8vw, 5.3rem);
+            font-family: "Karantina";
+            text-align: center;
+            margin: 30px auto 0;
+            border-bottom: 7px solid #7CFFAE;
+            padding: 8px 6px;
+            text-shadow: 0px 13px 3px rgba(0, 22, 0, 0.664);
+            animation: fade-in 1.6s linear;
+        }
+        
+        @keyframes fade-in {
+            0% { opacity: 0; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .title span {
+            color: #EEECEC;
+        }
+        
+        .subtitle {
+            padding: 10px;
+            margin: 20px auto;
+            color: rgb(177, 176, 176);
+            font-family: "Karantina";
+            width: 90%;
+            max-width: 800px;
+            text-align: center;
+            border-bottom: 7px solid #7CFFAE;
+            font-size: clamp(0.9rem, 3vw, 1.5rem);
+        }
+        
+        .back-btn {
+            background: #d9d9d9;
+            text-decoration: none;
+            padding: 10px 20px;
+            color: #498D49;
+            font-family: "Karantina";
+            font-size: clamp(0.8rem, 3vw, 2rem);
+            position: fixed;
+            top: 20px;
+            left: 0;
+            z-index: 9999;
+            border: 3px solid #7CFFAE;
+            border-style: groove;
+            border-radius: 0px 20px 20px 0px;
+            cursor: pointer;
+            transition: all 0.3s ease-in-out;
+        }
+        
+        .back-btn:hover {
+            background: #cac9c9;
+            box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+        }
+        
+        .options {
+            font-family: "Karantina";
+            color: whitesmoke;
+            margin: 20px;
+            font-size: clamp(1rem, 3vw, 1.7rem);
+        }
+        
+        .optionse {
+            background: #d9d9d9;
+            width: 96%;
+            margin: 20px auto;
+            position: relative;
+            border-radius: 0px 20px 20px 0px;
+        }
+        
+        .op h3 {
+            text-decoration: underline double #3B573E;
+            background: transparent;
+            color: rgba(0, 0, 0, 0.527);
+            margin-left: 94%;
+            font-family: "Karantina";
+            font-size: clamp(1rem, 3vw, 1.5rem);
+        }
+        
+        .op {
+            background: transparent;
+            padding: 8px 3px;
+            border-bottom: 10px solid #859129;
+            height: auto;
+            min-height: 180px;
+        }
+        
+        .op h2 {
+            margin-left: 5%;
+            background: transparent;
+            color: #498D49;
+            margin-top: 3px;
+            font-size: clamp(1.2rem, 3.5vw, 2.2rem);
+        }
+        
+        .opt {
+            border-left: 50px solid #50AF80;
+            background: #d9d9d9;
+            border-top: 13px solid #7CFFAE ;
+            border-bottom: 13px solid #7CFFAE ;
+            border-right: 8px solid #56da8988 ;
+            border-radius: 0px 20px 20px 0px;
+            box-shadow: -10px 5px 13px #74cca050;
+        }
+      
+        
+        .op p {
+            width: 90%;
+            margin: 10px 0 10px 5%;
+            background: transparent;
+            font-family: "Keania One";
+            color: black;
+            font-size: clamp(0.8rem, 2.5vw, 1.1rem);
+        }
+        
+        .op h2 strong {
+            background-color: transparent;
+            font-size: clamp(1.5rem, 5vw, 3.4rem);
+        }
+        
+        .threedot {
+            font-size: clamp(1.8rem, 5.3vw, 2.6rem);
+        }
+        
+        section {
+            background: linear-gradient(to bottom, #3F372B 97%);
+            border: 20px solid #3f6b32ea;
+            width: 100%;
+            margin: 40px auto 100px;
+            padding: 20px 0;
+        }
+        
+        .ts {
+            font-family: "Keania One";
+            font-size: clamp(1.8rem, 5vw, 3.4rem);
+            color: #7CFFAE;
+            margin: 20px 5%;
+            background-color: transparent;
+            text-shadow: 0px 8px 0px #377a59;
+        }
+        
+        .text {
+            color: #3B573E;
+            padding: 15px;
+            margin: 0 5% 20px;
+            background-color: #d9d9d9;
+            border: 10px solid rgba(255, 193, 111, 0.904);
+            border-style: ridge;
+            width: 90%;
+        }
+        
+        .text p {
+            margin-left: 4%;
+            background: transparent;
+            font-size: clamp(1.9rem, 3.5vw, 2.1rem);
+            line-height: 1.6;
+        }
+        
+        footer {
+            color: #3F372B;
+            height: auto;
+            width: 100%;
+            padding: 20px;
+            background: antiquewhite;
+            z-index: 9999999;
+            text-align: center;
+            text-transform: uppercase;
+            text-shadow: 3px 10px 3px rgba(10, 20, 0, 0.123);
+            text-decoration: underline;
+            font-size: clamp(1.5rem, 6vw, 3.5rem);
+            font-family: "Karantina";
+        }
+        
+        /* Media Queries para ajustes específicos */
+        @media screen and (max-width: 768px) {
+            .op h3 {
+                margin-left: 85%;
+            }
+            
+            .opt {
+                border-left-width: 30px;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            .op h3 {
+                margin-left: 80%;
+                font-size: 1.2rem;
+            }
+            
+            .opt {
+                border-left-width: 20px;
+            }
+            
+            .op {
+                min-height: 200px;
+            }
+            
+            .text {
+                padding: 10px;
+            }
+            
+            footer {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-btn">← voltar</a>
+
+    <h1 class="title">Cultive Vida, <span>Não Veneno</span></h1>
+    <h2 class="subtitle">Alternativas naturais para proteger sua plantação e sua saúde.</h2>
+    
+    <div class="options">
+        <h3>Alternativas :</h3>
+
+        <div class="optionse">
+            <div class="opt">
+                <div class="op">
+                    <h3>01</h3>
+                    <h2>Controle biológico:</h2>
+                    <p>Utilização de inimigos naturais das pragas, como predadores, parasitas e patógenos, para controlar sua população.</p>
+                </div>
+                <div class="op">
+                    <h3>02</h3>
+                    <h2>Bioinsumos:</h2>
+                    <p>Produtos elaborados com microrganismos (bactérias, fungos, vírus e nematóides) que atuam no controle de pragas e doenças.</p>
+                </div>
+                <div class="op">
+                    <h3>03</h3>
+                    <h2>Plantas repelentes e armadilhas:</h2>
+                    <p>Algumas plantas possuem propriedades que repelem pragas, enquanto outras atraem insetos benéficos.</p>
+                </div>
+                <div class="op">
+                    <h3>04</h3>
+                    <h2>Rotação de culturas:</h2>
+                    <p>Alternar o cultivo de diferentes espécies de plantas para interromper o ciclo de vida de pragas e doenças.</p>
+                </div>
+                <div class="op lastop">
+                    <h3 class="threedot">...</h3>
+                    <h2><strong>...</strong></h2>
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <h1 class="ts">
+                E se você é o consumidor:
+            </h1>
+
+            <div class="text">
+                <p>🏷️ Leia os rótulos e pesquise a procedência dos alimentos / Saber de onde vem o que você consome é um ato de cuidado com sua saúde e com o meio ambiente. <br><br>
+                   👨‍🌾 Participe de grupos de consumo consciente ou cestas agroecológicas / Muitas cidades têm grupos que conectam consumidores a produtores livres de veneno. <br><br>
+                   📚 Incentive a educação alimentar nas escolas / Apoiar projetos de horta escolar e alimentação saudável ajuda a formar uma nova geração mais consciente. <br><br>
+                   📣 Assine petições e participe de campanhas contra o uso abusivo de agrotóxicos / Sua voz tem poder. Mobilize-se por leis mais justas e por mais fiscalização. <br><br>
+                   🧪 Exija transparência nos dados sobre resíduos nos alimentos / Pressione por relatórios públicos e fiscalização da ANVISA e órgãos de saúde. <br><br>
+                   🏛️ Vote em quem defende a agroecologia e a saúde pública / A mudança também vem das urnas: informe-se sobre o posicionamento dos candidatos em relação ao uso de agrotóxicos.</p>
+            </div>
+        </section>
+    </div>
+    
+    <footer>Cultive Vida!</footer>
+</body>
+</html>
